@@ -1,626 +1,503 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <title>Contact BeeRad LLC | Mobile Equipment Repair in Lubbock, TX</title>
 
-  <meta name="description" content="Contact BeeRad LLC for mobile equipment repair and diagnostics in Lubbock, Texas. Call (806) 632-9458 or use our contact form. Serving West Texas areas.">
-  <meta name="keywords" content="contact equipment repair, mobile repair service, Lubbock TX, call repair technician">
-  <meta name="robots" content="index,follow">
-  <meta name="author" content="BeeRad LLC">
+  <meta name="description" content="Contact BeeRad LLC for mobile equipment repair and diagnostics in Lubbock, Texas and throughout West Texas. Call (806) 632-9458 or request service online.">
 
+  <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://beeradllc.com/contact.html">
-  <link rel="icon" type="image/png" href="/assets/Beerad.png">
-  <meta name="theme-color" content="#1a1a1a">
 
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Contact BeeRad LLC | Mobile Equipment Repair">
-  <meta property="og:description" content="Contact BeeRad LLC for mobile equipment repair and diagnostics in Lubbock, Texas.">
+  <meta property="og:title" content="Contact BeeRad LLC">
+  <meta property="og:description" content="Mobile equipment repair and diagnostics in Lubbock and West Texas.">
   <meta property="og:url" content="https://beeradllc.com/contact.html">
-  <meta property="og:site_name" content="BeeRad LLC">
+  <meta property="og:type" content="website">
+
+  <style>
+    :root {
+      --yellow: #f5c400;
+      --black: #111111;
+      --dark: #1c1c1c;
+      --gray: #bdbdbd;
+      --white: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--black);
+      color: var(--white);
+      line-height: 1.6;
+    }
+
+    a {
+      color: var(--yellow);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    header {
+      background: #000;
+      border-bottom: 3px solid var(--yellow);
+      padding: 15px 5%;
+    }
+
+    .header-inner {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .logo {
+      color: var(--yellow);
+      font-size: 28px;
+      font-weight: 900;
+      letter-spacing: 1px;
+    }
+
+    .logo span {
+      color: var(--white);
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+
+    nav a {
+      color: var(--white);
+      font-weight: bold;
+      font-size: 15px;
+    }
+
+    nav a:hover,
+    nav a.active {
+      color: var(--yellow);
+    }
+
+    .menu-toggle {
+      display: none;
+      background: var(--yellow);
+      color: #000;
+      border: none;
+      padding: 9px 13px;
+      font-size: 20px;
+      font-weight: bold;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #202020, #080808);
+      text-align: center;
+      padding: 65px 20px;
+      border-bottom: 1px solid #333;
+    }
+
+    .hero h1 {
+      color: var(--yellow);
+      font-size: clamp(32px, 5vw, 48px);
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      max-width: 750px;
+      margin: auto;
+      color: #ddd;
+      font-size: 18px;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 45px auto;
+      padding: 0 20px;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.3fr;
+      gap: 30px;
+    }
+
+    .contact-info,
+    .contact-form {
+      background: var(--dark);
+      border: 1px solid #383838;
+      border-radius: 8px;
+      padding: 30px;
+    }
+
+    h2 {
+      color: var(--yellow);
+      font-size: 25px;
+      margin-bottom: 20px;
+    }
+
+    .contact-info p {
+      margin-bottom: 17px;
+      color: #ddd;
+    }
+
+    .contact-info strong {
+      color: var(--yellow);
+    }
+
+    .contact-info a {
+      color: var(--white);
+    }
+
+    .contact-info a:hover {
+      color: var(--yellow);
+    }
+
+    .service-note {
+      margin-top: 25px;
+      padding: 15px;
+      border-left: 4px solid var(--yellow);
+      background: #252525;
+      color: #ddd;
+    }
+
+    .form-group {
+      margin-bottom: 17px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 7px;
+      color: var(--white);
+      font-weight: bold;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      padding: 13px;
+      border: 1px solid #555;
+      border-radius: 5px;
+      background: #111;
+      color: var(--white);
+      font-size: 16px;
+      font-family: inherit;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      outline: 2px solid var(--yellow);
+      border-color: var(--yellow);
+    }
+
+    textarea {
+      min-height: 140px;
+      resize: vertical;
+    }
+
+    select option {
+      background: #111;
+      color: white;
+    }
+
+    .submit-btn {
+      width: 100%;
+      background: var(--yellow);
+      color: #000;
+      border: none;
+      border-radius: 5px;
+      padding: 15px;
+      font-size: 17px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .submit-btn:hover {
+      background: #ffda35;
+    }
+
+    .form-disclaimer {
+      color: #aaa;
+      font-size: 13px;
+      margin-top: 12px;
+    }
+
+    footer {
+      margin-top: 60px;
+      padding: 25px 20px;
+      background: #000;
+      border-top: 3px solid var(--yellow);
+      text-align: center;
+      color: #aaa;
+    }
+
+    footer p {
+      margin: 5px 0;
+    }
+
+    @media (max-width: 750px) {
+      .header-inner {
+        flex-wrap: wrap;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      nav {
+        display: none;
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+        padding: 15px 0 5px;
+        gap: 14px;
+      }
+
+      nav.open {
+        display: flex;
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 45px 20px;
+      }
+
+      .contact-info,
+      .contact-form {
+        padding: 22px;
+      }
+    }
+  </style>
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "LocalBusiness",
+    "@type": "AutoRepair",
+    "@id": "https://beeradllc.com/#business",
     "name": "BeeRad LLC",
-    "image": "https://beeradllc.com/assets/Beerad.png",
-    "description": "Mobile heavy equipment repair and diagnostics in Lubbock, Texas",
     "url": "https://beeradllc.com/",
     "telephone": "+1-806-632-9458",
     "email": "beeradllc@gmail.com",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Lubbock",
-      "addressRegion": "TX",
-      "addressCountry": "US"
-    },
+    "description": "Mobile diagnostics and repair services for farm, construction, semi-truck, and automotive equipment.",
     "areaServed": [
-      {"@type": "City", "name": "Lubbock"},
-      {"@type": "City", "name": "Levelland"},
-      {"@type": "City", "name": "Littlefield"},
-      {"@type": "City", "name": "Post"},
-      {"@type": "City", "name": "Slaton"},
-      {"@type": "City", "name": "Tahoka"},
-      {"@type": "City", "name": "Lamesa"},
-      {"@type": "City", "name": "Sundown"},
-      {"@type": "City", "name": "Brownfield"},
-      {"@type": "City", "name": "Morton"},
-      {"@type": "State", "name": "Texas"}
-    ],
-    "contactPoint": {
-      "@type": "ContactPoint",
-      "contactType": "Customer Service",
-      "telephone": "+1-806-632-9458",
-      "email": "beeradllc@gmail.com"
-    }
+      {
+        "@type": "City",
+        "name": "Lubbock",
+        "containedInPlace": {
+          "@type": "State",
+          "name": "Texas"
+        }
+      },
+      {
+        "@type": "AdministrativeArea",
+        "name": "West Texas"
+      }
+    ]
   }
   </script>
-
-  <style>
-  *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth}
-
-  body{
-    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
-    color:#111111;
-    background:#f8f3ea;
-    line-height:1.7
-  }
-
-  header{
-    background:#1a1a1a;
-    color:#fff;
-    padding:1rem 2rem;
-    position:sticky;
-    top:0;
-    z-index:100
-  }
-
-  header nav{
-    max-width:1200px;
-    margin:auto;
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    gap:1rem;
-    flex-wrap:wrap
-  }
-
-  .logo{
-    font-size:1.5rem;
-    font-weight:800;
-    color:#ffd700
-  }
-
-  .logo a{
-    color:inherit;
-    text-decoration:none
-  }
-
-  .nav-toggle{
-    display:none;
-    background:none;
-    border:none;
-    color:#fff;
-    font-size:1.5rem;
-    cursor:pointer
-  }
-
-  .nav-links{
-    display:flex;
-    gap:1rem
-  }
-
-  nav a{
-    color:#fff;
-    text-decoration:none;
-    margin:0 .7rem;
-    font-weight:600;
-    padding:.5rem;
-    border-radius:4px
-  }
-
-  nav a:hover,nav a:focus{
-    color:#ffd700;
-    background:rgba(255,215,0,.1)
-  }
-
-  main{
-    max-width:1200px;
-    margin:auto;
-    padding:2rem
-  }
-
-  .hero{
-    background:linear-gradient(135deg,#1a1a1a,#333);
-    color:#fff;
-    padding:4rem 2rem;
-    border-radius:10px;
-    margin-bottom:3rem;
-    text-align:center
-  }
-
-  .hero h1{
-    font-size:clamp(2rem,5vw,3.2rem);
-    margin-bottom:1rem;
-    color:#ffd700
-  }
-
-  .hero p{
-    font-size:1.12rem;
-    color:#f4f4f4;
-    max-width:850px;
-    margin:0 auto 1.5rem
-  }
-
-  .contact-container{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:3rem;
-    margin:3rem 0
-  }
-
-  .contact-form{
-    background:#fff;
-    padding:2rem;
-    border-radius:10px;
-    border:2px solid #ffd700;
-    box-shadow:0 4px 12px rgba(0,0,0,.1)
-  }
-
-  .contact-info{
-    background:#f9f4ee;
-    padding:2rem;
-    border-radius:10px;
-    border-left:4px solid #ffd700
-  }
-
-  .form-group{
-    margin-bottom:1.5rem
-  }
-
-  label{
-    display:block;
-    font-weight:600;
-    color:#111;
-    margin-bottom:.5rem
-  }
-
-  input,textarea,select{
-    width:100%;
-    padding:.75rem;
-    border:1px solid #ddd;
-    border-radius:5px;
-    font-family:inherit;
-    font-size:1rem
-  }
-
-  input:focus,textarea:focus,select:focus{
-    outline:none;
-    border-color:#ffd700;
-    box-shadow:0 0 0 3px rgba(255,215,0,.1)
-  }
-
-  textarea{
-    resize:vertical;
-    min-height:120px
-  }
-
-  .btn{
-    display:inline-block;
-    padding:.85rem 1.5rem;
-    background:#ffd700;
-    color:#1a1a1a;
-    border:none;
-    border-radius:5px;
-    font-weight:800;
-    cursor:pointer;
-    transition:transform .2s,background .2s;
-    min-width:120px
-  }
-
-  .btn:hover{
-    transform:translateY(-2px);
-    background:#ffed4e
-  }
-
-  .btn:focus{
-    outline:2px solid #1a1a1a;
-    outline-offset:2px
-  }
-
-  .btn:disabled{
-    opacity:.6;
-    cursor:not-allowed
-  }
-
-  .contact-item{
-    margin-bottom:2rem
-  }
-
-  .contact-item h3{
-    color:#ffd700;
-    font-size:1.2rem;
-    margin-bottom:.5rem
-  }
-
-  .contact-item p{
-    color:#262626;
-    line-height:1.8
-  }
-
-  .service-areas{
-    margin-top:2rem;
-    background:#fff;
-    padding:1.5rem;
-    border-radius:9px;
-    border:2px solid #ffd700
-  }
-
-  .service-areas h3{
-    color:#111;
-    margin-bottom:1rem
-  }
-
-  .service-areas ul{
-    list-style:none;
-    columns:2;
-    gap:1rem
-  }
-
-  .service-areas li{
-    padding:.25rem 0;
-    color:#262626
-  }
-
-  .service-areas li:before{
-    content:"✓ ";
-    color:#ffd700;
-    font-weight:bold;
-    margin-right:.5rem
-  }
-
-  footer{
-    background:#1a1a1a;
-    color:#fff;
-    padding:2rem;
-    text-align:center;
-    margin-top:3rem
-  }
-
-  footer p{
-    color:#e8e8e8;
-    margin:.35rem
-  }
-
-  footer a{
-    color:#ffd700;
-    text-decoration:none
-  }
-
-  footer a:hover{
-    text-decoration:underline
-  }
-
-  @media(max-width:768px){
-    .nav-toggle{display:block}
-
-    .nav-links{
-      display:none;
-      position:absolute;
-      top:4rem;
-      left:0;
-      right:0;
-      background:#1a1a1a;
-      flex-direction:column;
-      padding:1rem;
-      gap:0
-    }
-
-    .nav-links.active{display:flex}
-
-    header nav{justify-content:space-between}
-    .logo{width:auto}
-    .hero{padding:2rem 1.25rem}
-    main{padding:1rem}
-
-    .contact-container{
-      grid-template-columns:1fr;
-      gap:2rem
-    }
-
-    .btn{
-      width:100%;
-      padding:1rem
-    }
-
-    .service-areas ul{columns:1}
-  }
-  </style>
 </head>
 
 <body>
 
-<header role="banner">
-  <nav aria-label="Primary navigation" role="navigation">
+  <header>
+    <div class="header-inner">
+      <a class="logo" href="index.html">BeeRad <span>LLC</span></a>
 
-    <div class="logo">
-      <a href="/" title="BeeRad LLC Home">BeeRad LLC</a>
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Toggle navigation"
+        aria-expanded="false">
+        ☰
+      </button>
+
+      <nav id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="projects.html">Projects</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
     </div>
-
-    <button class="nav-toggle"
-            aria-label="Toggle navigation menu"
-            aria-expanded="false"
-            id="nav-toggle">☰</button>
-
-    <div class="nav-links" id="nav-links">
-      <a href="/" title="Home">Home</a>
-      <a href="services.html" title="Services">Services</a>
-      <a href="projects.html" title="Projects">Projects</a>
-      <a href="about.html" title="About">About</a>
-      <a href="contact.html" title="Contact Us">Contact</a>
-      <a href="privacy-policy.html" title="Privacy Policy">Privacy</a>
-    </div>
-
-  </nav>
-</header>
-
-<main role="main">
+  </header>
 
   <section class="hero">
     <h1>Contact BeeRad LLC</h1>
-    <p>Mobile equipment repair and diagnostics in Lubbock, Texas. Call or email us today for fast service.</p>
+    <p>
+      Need equipment diagnostics or repair?
+      Contact BeeRad for mobile service. We come to you
+      so you don't have to transport your equipment.
+    </p>
   </section>
 
-  <div class="contact-container">
+  <main class="container">
+    <div class="contact-grid">
 
-    <section class="contact-form">
-
-      <h2>Send a Message</h2>
-
-      <form method="POST"
-            action="https://formspree.io/f/mjyryjpv"
-            name="contactForm"
-            id="contactForm">
-
-        <input type="hidden"
-               name="_subject"
-               value="New BeeRad Website Service Request">
-
-        <div class="form-group">
-          <label for="name">Name *</label>
-          <input type="text"
-                 id="name"
-                 name="name"
-                 required
-                 aria-required="true"
-                 autocomplete="name"
-                 placeholder="Your name">
-        </div>
-
-        <div class="form-group">
-          <label for="email">Email *</label>
-          <input type="email"
-                 id="email"
-                 name="email"
-                 required
-                 aria-required="true"
-                 autocomplete="email"
-                 placeholder="your@email.com">
-        </div>
-
-        <div class="form-group">
-          <label for="phone">Phone</label>
-          <input type="tel"
-                 id="phone"
-                 name="phone"
-                 autocomplete="tel"
-                 placeholder="(806) 555-0123">
-        </div>
-
-        <div class="form-group">
-          <label for="service">Service Needed *</label>
-
-          <select id="service" name="service" required aria-required="true">
-            <option value="">-- Select a service --</option>
-            <option value="Diagnostics">Equipment Diagnostics</option>
-            <option value="Electrical">Electrical Repair</option>
-            <option value="Hydraulic">Hydraulic Service</option>
-            <option value="HVAC">HVAC Service</option>
-            <option value="General">General Equipment Repair</option>
-            <option value="Maintenance">Preventive Maintenance</option>
-            <option value="Other">Other</option>
-          </select>
-        </div>
-
-        <div class="form-group">
-          <label for="message">Message *</label>
-
-          <textarea id="message"
-                    name="message"
-                    required
-                    aria-required="true"
-                    placeholder="Describe your equipment issue and service needs..."></textarea>
-        </div>
-
-        <button type="submit" class="btn" id="submit-button">
-          Send Message
-        </button>
-
-        <p style="font-size:0.85rem;color:#666;margin-top:1rem;">
-          * Required fields
-        </p>
-
-      </form>
-
-    </section>
-
-    <section class="contact-info">
-
-      <h2>Get in Touch</h2>
-
-      <div class="contact-item">
-        <h3>Phone</h3>
+      <section class="contact-info">
+        <h2>Get in Touch</h2>
 
         <p>
-          <a href="tel:+18066329458"
-             style="color:#ffd700;text-decoration:none;font-weight:bold;">
-            (806) 632-9458
-          </a>
+          <strong>Phone:</strong><br>
+          <a href="tel:+18066329458">(806) 632-9458</a>
         </p>
-
-        <p style="font-size:0.9rem;color:#666;">
-          Mobile service available 24/7 for emergencies
-        </p>
-      </div>
-
-      <div class="contact-item">
-        <h3>Email</h3>
 
         <p>
-          <a href="mailto:beeradllc@gmail.com"
-             style="color:#ffd700;text-decoration:none;font-weight:bold;">
+          <strong>Email:</strong><br>
+          <a href="mailto:beeradllc@gmail.com">
             beeradllc@gmail.com
           </a>
         </p>
 
-        <p style="font-size:0.9rem;color:#666;">
-          Response within 24 hours
-        </p>
-      </div>
-
-      <div class="contact-item">
-        <h3>Location</h3>
-        <p>Lubbock, Texas</p>
-
-        <p style="font-size:0.9rem;color:#666;">
-          Serving West Texas and surrounding areas
-        </p>
-      </div>
-
-      <div class="service-areas">
-
-        <h3>Service Areas</h3>
-
-        <ul>
-          <li>Lubbock</li>
-          <li>Levelland</li>
-          <li>Littlefield</li>
-          <li>Post</li>
-          <li>Slaton</li>
-          <li>Tahoka</li>
-          <li>Lamesa</li>
-          <li>Sundown</li>
-          <li>Brownfield</li>
-          <li>Morton</li>
-        </ul>
-
-        <p style="font-size:0.85rem;color:#666;margin-top:1rem;border-top:1px solid #ddd;padding-top:1rem;">
-          Call for service availability in other West Texas areas
+        <p>
+          <strong>Service Area:</strong><br>
+          Lubbock, Texas and surrounding West Texas communities.
         </p>
 
-      </div>
+        <p>
+          <strong>Service Type:</strong><br>
+          Mobile diagnostics and repair.
+        </p>
 
-    </section>
+        <div class="service-note">
+          <strong>We come to you.</strong><br>
+          BeeRad provides on-site service for equipment,
+          helping you avoid the time and expense of transporting
+          equipment to a repair facility.
+        </div>
+      </section>
 
-  </div>
+      <section class="contact-form">
+        <h2>Request Service</h2>
 
-</main>
+        <form
+          action="https://formspree.io/f/mjyryjpv"
+          method="POST"
+          id="contactForm">
 
-<footer role="contentinfo">
+          <input
+            type="hidden"
+            name="_subject"
+            value="New BeeRad LLC Website Service Request">
 
-  <p>
-    <strong>BeeRad LLC</strong> — Mobile Equipment Repair & Diagnostics
-  </p>
+          <div class="form-group">
+            <label for="name">Name *</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              autocomplete="name"
+              required>
+          </div>
 
-  <p>Lubbock, Texas and surrounding West Texas service areas</p>
+          <div class="form-group">
+            <label for="email">Email *</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              autocomplete="email"
+              required>
+          </div>
 
-  <p>
-    Phone:
-    <a href="tel:+18066329458">(806) 632-9458</a>
-    · Email:
-    <a href="mailto:beeradllc@gmail.com">beeradllc@gmail.com</a>
-  </p>
+          <div class="form-group">
+            <label for="phone">Phone Number *</label>
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              autocomplete="tel"
+              required>
+          </div>
 
-  <p>
-    <a href="privacy-policy.html">Privacy Policy</a>
-  </p>
+          <div class="form-group">
+            <label for="service">Type of Service *</label>
+            <select id="service" name="service" required>
+              <option value="">Select a service</option>
+              <option value="Farm Equipment">Farm Equipment</option>
+              <option value="Construction Equipment">Construction Equipment</option>
+              <option value="Semi Truck / Heavy Truck">Semi Truck / Heavy Truck</option>
+              <option value="Automotive">Automotive</option>
+              <option value="Diagnostics">Diagnostics</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
 
-  <p>&copy; 2024 BeeRad LLC. All rights reserved.</p>
+          <div class="form-group">
+            <label for="message">Describe Your Repair Needs *</label>
+            <textarea
+              id="message"
+              name="message"
+              placeholder="Tell us about your equipment, problem, and location..."
+              required></textarea>
+          </div>
 
-</footer>
+          <button type="submit" class="submit-btn">
+            Send Service Request
+          </button>
 
-<script>
+          <p class="form-disclaimer">
+            * Required fields. Submitting this form sends your
+            information to BeeRad LLC so we can respond to your request.
+          </p>
 
-// Mobile navigation
-document.getElementById('nav-toggle').addEventListener('click',function(){
+        </form>
+      </section>
 
-  const navLinks=document.getElementById('nav-links');
-  const isActive=navLinks.classList.contains('active');
+    </div>
+  </main>
 
-  navLinks.classList.toggle('active');
+  <footer>
+    <p><strong>BeeRad LLC</strong></p>
+    <p>Mobile Equipment Diagnostics & Repair</p>
+    <p>
+      <a href="tel:+18066329458">(806) 632-9458</a>
+      |
+      <a href="mailto:beeradllc@gmail.com">beeradllc@gmail.com</a>
+    </p>
+    <p>&copy; <span id="year"></span> BeeRad LLC. All rights reserved.</p>
+  </footer>
 
-  this.setAttribute('aria-expanded',String(!isActive));
+  <script>
+    // Mobile navigation
+    const menuToggle = document.getElementById("menuToggle");
+    const mainNav = document.getElementById("mainNav");
 
-});
+    menuToggle.addEventListener("click", function () {
+      const isOpen = mainNav.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", isOpen);
+    });
 
-document.querySelectorAll('.nav-links a').forEach(link=>{
+    // Footer year
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
 
-  link.addEventListener('click',()=>{
+    // Contact form validation
+    const contactForm = document.getElementById("contactForm");
 
-    document.getElementById('nav-links').classList.remove('active');
-
-    document.getElementById('nav-toggle')
-      .setAttribute('aria-expanded','false');
-
-  });
-
-});
-
-// Contact form validation and reply-to setup
-const form=document.getElementById('contactForm');
-
-form.addEventListener('submit',function(e){
-
-  const name=document.getElementById('name').value.trim();
-  const email=document.getElementById('email').value.trim();
-  const message=document.getElementById('message').value.trim();
-  const service=document.getElementById('service').value;
-
-  if(!name || !email || !message || !service){
-
-    e.preventDefault();
-
-    alert('Please fill in all required fields.');
-
-    return;
-
-  }
-
-  // Use the customer's email for replies
-  let replyTo=document.getElementById('replyto');
-
-  if(!replyTo){
-
-    replyTo=document.createElement('input');
-
-    replyTo.type='hidden';
-    replyTo.name='_replyto';
-    replyTo.id='replyto';
-
-    form.appendChild(replyTo);
-
-  }
-
-  replyTo.value=email;
-
-});
-
-</script>
+    contactForm.addEventListener("submit", function (event) {
+      if (!contactForm.checkValidity()) {
+        event.preventDefault();
+        contactForm.reportValidity();
+      }
+    });
+  </script>
 
 </body>
 </html>
