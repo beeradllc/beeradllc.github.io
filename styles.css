@@ -76,7 +76,7 @@ main {
   color: var(--white);
   padding: 4rem 2rem;
   border-radius: 10px;
-  border-bottom: 1px solid #333;
+  border: 2px solid var(--yellow);
   margin-bottom: 3rem;
   text-align: center;
 }
@@ -149,7 +149,7 @@ h3 { margin-bottom: 0.5rem; }
   background: var(--dark);
   padding: 1.5rem;
   border-radius: 9px;
-  border: 1px solid #383838;
+  border: 2px solid var(--yellow);
   box-shadow: none;
 }
 .card p,
@@ -162,7 +162,7 @@ h3 { margin-bottom: 0.5rem; }
 .cta {
   background: linear-gradient(135deg, #202020, #080808);
   color: var(--white);
-  border: 1px solid #333;
+  border: 2px solid var(--yellow);
   padding: 3rem 2rem;
   border-radius: 10px;
   text-align: center;
@@ -221,7 +221,7 @@ h3 { margin-bottom: 0.5rem; }
 }
 .content {
   background: var(--dark);
-  border: 1px solid #383838;
+  border: 2px solid var(--yellow);
   border-radius: 9px;
   padding: 2rem;
 }
@@ -248,7 +248,7 @@ h3 { margin-bottom: 0.5rem; }
   background: var(--dark);
   border-radius: 10px;
   overflow: hidden;
-  border: 1px solid #383838;
+  border: 2px solid var(--yellow);
   box-shadow: none;
   transition: transform 0.3s ease, border-color 0.3s ease;
 }
